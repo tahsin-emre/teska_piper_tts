@@ -1,0 +1,32 @@
+name: teska_piper_tts
+description: "A new Flutter plugin project."
+version: 0.0.1
+homepage:
+
+environment:
+  sdk: ^3.8.1
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.tahsinemre.teska_piper_tts
+        pluginClass: TeskaPiperTtsPlugin
+      ios:
+        pluginClass: TeskaPiperTtsPlugin
+
+  # Model assets for Piper TTS
+  assets:
+    - assets/models/turkish/
+    - assets/models/english/

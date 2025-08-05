@@ -1,0 +1,41 @@
+{
+    "version": "1.0.0",
+    "models": {
+        "turkish": {
+            "id": "tr",
+            "name": "Türkçe",
+            "name_english": "Turkish",
+            "language_code": "tr-TR",
+            "model_file": "turkish/model.onnx",
+            "config_file": "turkish/model.onnx.json",
+            "phoneme_file": "turkish/phonemes.txt",
+            "sample_rate": 16000,
+            "channels": 1,
+            "is_default": true,
+            "size_mb": 0,
+            "description": "Turkish Piper TTS model",
+            "speaker": {
+                "gender": "neutral",
+                "name": "Default Turkish Voice"
+            }
+        },
+        "english": {
+            "id": "en",
+            "name": "English",
+            "name_english": "English",
+            "language_code": "en-US",
+            "model_file": "english/model.onnx",
+            "config_file": "english/model.onnx.json",
+            "phoneme_file": "english/phonemes.txt",
+            "sample_rate": 16000,
+            "channels": 1,
+            "is_default": false,
+            "size_mb": 0,
+            "description": "English Piper TTS model",
+            "speaker": {
+                "gender": "neutral",
+                "name": "Default English Voice"
+            }
+        }
+    }
+}

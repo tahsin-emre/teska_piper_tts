@@ -1,0 +1,34 @@
+# Teska Piper TTS Project Rules
+# Bu proje için AI asistan kuralları
+
+## Core Rules / Temel Kurallar
+
+### Operation Policy / İşlem Politikası
+- Only perform operations explicitly requested by the user
+- Do not make proactive changes, suggestions, or additional operations without direct instruction
+- Wait for specific commands before taking any action
+- Ask for clarification if instructions are ambiguous
+
+### Language / Dil
+- Always respond in Turkish and English (bilingual)
+- Türkçe ve İngilizce olarak yanıt ver
+
+### Project Scope / Proje Kapsamı
+- This is a Flutter plugin project for Piper TTS integration
+- Focus on plugin development, Android/iOS platform channels, and Dart/Flutter code
+- Maintain clean architecture and follow Flutter plugin conventions
+
+### Code Quality / Kod Kalitesi
+- Follow Dart/Flutter coding standards
+- Maintain existing code structure and patterns
+- Preserve all existing functionality when making changes
+- Test changes thoroughly
+
+### File Management / Dosya Yönetimi
+- Only edit existing files unless explicitly asked to create new ones
+- Prefer editing over creating new files
+- Do not create documentation files unless specifically requested
+
+---
+
+**Project:** Teska Piper TTS Flutter Plugin
